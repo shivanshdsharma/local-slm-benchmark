@@ -1,0 +1,1 @@
+"""Local SLM Benchmark — offline inference benchmarking and API."""
